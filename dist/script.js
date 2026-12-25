@@ -1,5 +1,6 @@
 (() => {
   const target = new Date('2026-12-25T00:00:00-05:00').getTime();
+  const unlockAt = target - 5 * 60 * 1000;
   const ids = ['days', 'hours', 'minutes', 'seconds'];
   const pad = (number, digits = 2) => String(number).padStart(digits, '0');
   const surprise = document.getElementById('christmas-surprise');
@@ -7,6 +8,7 @@
   const canvas = document.getElementById('fireworks');
   const ctx = canvas.getContext('2d');
   let fireworkTimer;
+  let celebrationShown = false;
 
   function makeSnow() {
     const fragment = document.createDocumentFragment();
@@ -22,10 +24,14 @@
   }
 
   function updateCountdown() {
-    const difference = target - Date.now();
+    const now = Date.now();
+    document.body.classList.toggle('locked', now < unlockAt);
+    const difference = target - now;
     if (difference <= 0) {
       ids.forEach((id) => (document.getElementById(id).textContent = id === 'days' ? '000' : '00'));
-      activateChristmas();
+      document.getElementById('countdown-title').textContent = '¡Feliz Navidad, mi Niki! ❤️🎄';
+      document.getElementById('countdown-copy').textContent = 'Te quiero muchísimo.';
+      if (!celebrationShown) activateChristmas();
       return;
     }
     const seconds = Math.floor(difference / 1000);
@@ -46,7 +52,7 @@
   }
   function activateChristmas() {
     if (!surprise.hidden) return;
-    localStorage.setItem('niki-christmas-2026', 'opened');
+    celebrationShown = true;
     surprise.hidden = false; resizeCanvas(); burst(); setTimeout(burst, 480); setTimeout(burst, 960); fireworkTimer = setInterval(burst, 2400);
   }
   function closeSurprise(event) { if (event.target === surprise) { surprise.hidden = true; clearInterval(fireworkTimer); ctx.clearRect(0, 0, innerWidth, innerHeight); } }
@@ -60,5 +66,4 @@
   surprise.addEventListener('click', closeSurprise); addEventListener('resize', resizeCanvas);
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), { threshold: .12 }); document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
   makeSnow(); updateCountdown(); setInterval(updateCountdown, 1000);
-  if (Date.now() >= target || localStorage.getItem('niki-christmas-2026') === 'opened' && Date.now() >= target) activateChristmas();
 })();
