@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#16060d" />
+    <meta name="description" content="Una Navidad especial para Niki." />
+    <title>Para mi Niki · Navidad 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="stars" aria-hidden="true"></div>
+    <div id="snow" aria-hidden="true"></div>
+    <div class="fairy-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+    <main>
+      <section class="hero section-shell" aria-labelledby="page-title">
+        <p class="eyebrow">24 · 25 DICIEMBRE · 2026</p>
+        <div class="hero-mark" aria-hidden="true">✦</div>
+        <p class="script-intro">Una pequeña noche para recordar</p>
+        <h1 id="page-title">Una Navidad especial<br />para una persona especial.</h1>
+        <p class="hero-dedication">Para ti, mi Niki <span aria-hidden="true">♥</span></p>
+        <a class="down-link" href="#cuenta">un deseo está por llegar <span aria-hidden="true">⌄</span></a>
+      </section>
+
+      <section id="cuenta" class="countdown section-shell reveal" aria-labelledby="countdown-title">
+        <div class="section-kicker"><span></span> la espera más bonita <span></span></div>
+        <h2 id="countdown-title">Faltan unos instantes<br />para la magia.</h2>
+        <p class="section-copy">Cuando el reloj llegue a medianoche en Perú, esta página guardará para siempre un pequeño deseo para ti.</p>
+        <div id="timer" class="timer" aria-live="polite" aria-label="Cuenta regresiva a Navidad">
+          <div><strong id="days">000</strong><span>días</span></div>
+          <div><strong id="hours">00</strong><span>horas</span></div>
+          <div><strong id="minutes">00</strong><span>minutos</span></div>
+          <div><strong id="seconds">00</strong><span>segundos</span></div>
+        </div>
+        <p class="lima-time">Hora de Perú · America/Lima</p>
+      </section>
+
+      <section class="story section-shell reveal" aria-labelledby="story-title">
+        <div class="section-heading">
+          <p class="eyebrow">NUESTRA PEQUEÑA HISTORIA</p>
+          <h2 id="story-title">Momentos que ya tienen<br />un lugar en mi corazón.</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-date">28 OCT · 2026</div>
+            <div class="timeline-dot"><span>☎</span></div>
+            <article><h3>La primera llamada</h3><p>La primera vez que hablamos por llamada. Si pudiera volver a ese momento, lo repetiría una y mil veces.</p></article>
+          </li>
+          <li>
+            <div class="timeline-date">17 DIC · 2026</div>
+            <div class="timeline-dot"><span>✦</span></div>
+            <article><h3>El día que te vi</h3><p>La primera vez que te vi. Sin imaginarlo, llegaste a iluminar mi final del 2026 y lo cambiaste para bien.</p></article>
+          </li>
+          <li>
+            <div class="timeline-date">25 DIC · 2026</div>
+            <div class="timeline-dot"><span>♥</span></div>
+            <article><h3>Un deseo de Navidad</h3><p>Mi deseo esta Navidad es que nunca te falten motivos para sonreír y que podamos seguir compartiendo momentos bonitos.</p></article>
+          </li>
+        </ol>
+      </section>
+
+      <section class="memories section-shell reveal" aria-labelledby="memories-title">
+        <p class="eyebrow">RECUERDOS PARA GUARDAR</p>
+        <h2 id="memories-title">Pequeños momentos,<br />mucho cariño.</h2>
+        <p class="section-copy">Toca una foto para verla de cerca. Cada una lleva un pedacito de esta historia.</p>
+        <div class="polaroid-grid">
+          <button class="polaroid tilt-left image-trigger" data-image="assets/niki-celebracion.jpeg" data-caption="Una mirada que ilumina cualquier momento.">
+            <span class="tape"></span><img src="assets/niki-celebracion.jpeg" alt="Nikole en una celebración" loading="lazy" /><span class="polaroid-note">para recordar tu luz <b>♥</b></span>
+          </button>
+          <button class="polaroid tilt-right image-trigger" data-image="assets/niki-recuerdo.jpeg" data-caption="Un momento bonito para atesorar.">
+            <span class="tape gold"></span><img src="assets/niki-recuerdo.jpeg" alt="Nikole descansando al aire libre" loading="lazy" /><span class="polaroid-note">un día bonito <b>✦</b></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="milo section-shell reveal" aria-labelledby="milo-title">
+        <div class="milo-heading"><span class="paw" aria-hidden="true">♣</span><p class="eyebrow">INVITADO ESPECIAL</p><h2 id="milo-title">Milo, el más<br />tierno de la casa.</h2><p>Porque los recuerdos más lindos también tienen patitas.</p></div>
+        <div class="milo-grid">
+          <button class="milo-photo image-trigger" data-image="assets/milo-paseo.jpeg" data-caption="Milo en uno de sus paseos."><img src="assets/milo-paseo.jpeg" alt="Milo sentado durante un paseo" loading="lazy" /></button>
+          <button class="milo-photo image-trigger" data-image="assets/milo-luces.jpeg" data-caption="Milo bajo unas luces azules."><img src="assets/milo-luces.jpeg" alt="Milo bajo luces azules" loading="lazy" /></button>
+          <button class="milo-photo image-trigger" data-image="assets/milo-navidad.jpeg" data-caption="Milo con su collar rojo, listo para Navidad."><img src="assets/milo-navidad.jpeg" alt="Milo con collar rojo" loading="lazy" /></button>
+        </div>
+      </section>
+
+      <section class="moving-memories section-shell reveal" aria-labelledby="moving-title">
+        <p class="eyebrow">MOMENTOS EN MOVIMIENTO</p>
+        <h2 id="moving-title">Dos instantes que también<br />merecen quedarse aquí.</h2>
+        <div class="video-grid">
+          <figure><video controls playsinline preload="metadata" poster="assets/niki-celebracion.jpeg"><source src="assets/niki-paseo.mp4" type="video/mp4" /></video><figcaption>Una caminata bajo el sol.</figcaption></figure>
+          <figure><video controls playsinline preload="metadata" poster="assets/milo-paseo.jpeg"><source src="assets/niki-y-milo.mp4" type="video/mp4" /></video><figcaption>Niki y Milo, juntos.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="letter-section section-shell reveal" aria-labelledby="letter-title">
+        <p class="eyebrow">UNA CARTA PARA TI</p>
+        <h2 id="letter-title">Hay cosas que quería decirte<br />con calma.</h2>
+        <button id="envelope" class="envelope" aria-expanded="false" aria-controls="letter-panel">
+          <span class="envelope-heart" aria-hidden="true">♥</span><span class="envelope-flap"></span><span class="envelope-label">Ábrelo, mi Niki <span aria-hidden="true">💌</span></span>
+        </button>
+        <article id="letter-panel" class="letter" hidden>
+          <p class="letter-salutation">Mi Niki:</p>
+          <p>Quizás no llevamos tanto tiempo conociéndonos, pero has conseguido hacer especial esta última parte de mi 2026.</p>
+          <p>Desde aquella primera llamada del 28 de octubre hasta el 17 de diciembre, cuando tuve la oportunidad de verte, cada momento contigo se ha convertido en un recuerdo que guardo con mucho cariño.</p>
+          <p>Gracias por llegar, por las sonrisas y por iluminar mis días sin siquiera darte cuenta.</p>
+          <p>No sé qué nos traerá el próximo año, pero espero que esté lleno de momentos bonitos contigo.</p>
+          <p>Feliz Navidad, mi Niki.</p>
+          <p class="letter-love">Te quiero. <span aria-hidden="true">♥</span></p>
+          <p class="signature">Con cariño,<br /><em>Giussepe</em></p>
+        </article>
+      </section>
+    </main>
+
+    <section id="christmas-surprise" class="surprise" aria-live="assertive" hidden>
+      <div class="surprise-inner"><span aria-hidden="true">✦</span><p>La Navidad ya llegó</p><h2>¡Feliz Navidad,<br />mi Niki! <b>♥</b><span aria-hidden="true">🎄</span></h2><p class="surprise-love">Te quiero muchísimo.</p></div>
+    </section>
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Fotografía ampliada" hidden><button class="close-lightbox" aria-label="Cerrar fotografía">×</button><img src="" alt="" /><p></p></div>
+    <footer>Hecho con mucho cariño para Niki · Navidad 2026 <span aria-hidden="true">♥</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
